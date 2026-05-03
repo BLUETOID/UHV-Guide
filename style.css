@@ -1,0 +1,564 @@
+/* ================================================
+   VALUE EDUCATION – GLOBAL STYLESHEET
+   Professional · Minimal · Clean
+   No gradients · No shadows · No neon colors
+   ================================================ */
+
+/* --- Reset --- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- Base --- */
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    line-height: 1.75;
+    color: #111111;
+    background-color: #ffffff;
+}
+
+/* --- Layout Wrapper --- */
+.wrapper {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 28px;
+}
+
+/* ------------------------------------------------
+   NAVIGATION
+   ------------------------------------------------ */
+nav {
+    border-bottom: 2px solid #111111;
+    background-color: #ffffff;
+}
+
+.nav-inner {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    min-height: 52px;
+}
+
+.site-brand {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #111111;
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 16px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    display: block;
+    padding: 16px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #111111;
+    border-left: 1px solid #dddddd;
+}
+
+nav ul li:last-child a {
+    border-right: 1px solid #dddddd;
+}
+
+nav ul li a:hover {
+    background-color: #f5f5f5;
+}
+
+/* ------------------------------------------------
+   MAIN CONTENT
+   ------------------------------------------------ */
+main {
+    padding-top: 52px;
+    padding-bottom: 80px;
+}
+
+/* ------------------------------------------------
+   PAGE HEADER
+   ------------------------------------------------ */
+.page-header {
+    margin-bottom: 52px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #111111;
+}
+
+.page-header h1 {
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: #111111;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    font-size: 0.92rem;
+    color: #555555;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ------------------------------------------------
+   HEADINGS
+   ------------------------------------------------ */
+h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #111111;
+    margin-top: 52px;
+    margin-bottom: 18px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #cccccc;
+    letter-spacing: -0.01em;
+}
+
+h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #111111;
+    margin-bottom: 10px;
+    margin-top: 0;
+}
+
+h4 {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #666666;
+    margin-top: 16px;
+    margin-bottom: 6px;
+}
+
+/* ------------------------------------------------
+   PARAGRAPHS & TEXT
+   ------------------------------------------------ */
+p {
+    color: #111111;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+strong {
+    font-weight: 700;
+}
+
+/* ------------------------------------------------
+   LISTS
+   ------------------------------------------------ */
+ul,
+ol {
+    padding-left: 20px;
+    margin-bottom: 10px;
+}
+
+li {
+    color: #111111;
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+    line-height: 1.65;
+}
+
+/* ------------------------------------------------
+   SECTION BLOCKS (Topic cards)
+   ------------------------------------------------ */
+section {
+    margin-bottom: 16px;
+    padding: 18px 20px;
+    border: 1px solid #e2e2e2;
+    border-left: 3px solid #111111;
+}
+
+/* ------------------------------------------------
+   KEY TAKEAWAYS BOX
+   ------------------------------------------------ */
+.takeaways {
+    margin-top: 56px;
+    padding: 24px 28px;
+    background-color: #f5f5f5;
+    border-top: 3px solid #111111;
+    border-bottom: 1px solid #dddddd;
+}
+
+.takeaways h2 {
+    margin-top: 0;
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 16px;
+}
+
+.takeaways li {
+    font-size: 0.93rem;
+}
+
+/* ------------------------------------------------
+   IMPORTANT QUESTIONS BOX
+   ------------------------------------------------ */
+.imp-questions {
+    margin-top: 24px;
+    padding: 24px 28px;
+    border: 1px solid #cccccc;
+}
+
+.imp-questions h2 {
+    margin-top: 0;
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 16px;
+}
+
+.imp-questions li {
+    font-size: 0.93rem;
+    margin-bottom: 8px;
+}
+
+/* ------------------------------------------------
+   HOME PAGE – UNIT LIST
+   ------------------------------------------------ */
+.unit-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 48px 0;
+    border-top: 1px solid #dddddd;
+}
+
+.unit-list li {
+    display: flex;
+    gap: 24px;
+    padding: 18px 0;
+    border-bottom: 1px solid #eeeeee;
+    align-items: baseline;
+    font-size: 0.95rem;
+}
+
+.unit-list li a {
+    font-weight: 600;
+    color: #111111;
+    text-decoration: none;
+    min-width: 230px;
+    flex-shrink: 0;
+}
+
+.unit-list li a:hover {
+    text-decoration: underline;
+}
+
+.unit-list li span {
+    color: #555555;
+    font-size: 0.9rem;
+}
+
+/* ------------------------------------------------
+   HOME PAGE – HOW TO USE
+   ------------------------------------------------ */
+.how-to-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    counter-reset: step;
+}
+
+.how-to-list li {
+    counter-increment: step;
+    display: flex;
+    gap: 20px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 0.93rem;
+    color: #111111;
+}
+
+.how-to-list li::before {
+    content: counter(step, decimal-leading-zero);
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #aaaaaa;
+    min-width: 22px;
+    padding-top: 3px;
+    flex-shrink: 0;
+}
+
+/* ------------------------------------------------
+   PYQ PAGE
+   ------------------------------------------------ */
+.pyq-section-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-top: 52px;
+    margin-bottom: 0;
+    padding: 12px 16px;
+    background-color: #111111;
+    letter-spacing: 0.04em;
+    border-bottom: none;
+}
+
+.pyq-unit {
+    margin-top: 28px;
+}
+
+.pyq-unit h3 {
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #444444;
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.pyq-unit ol {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.pyq-unit ol li {
+    font-size: 0.93rem;
+    margin-bottom: 10px;
+    line-height: 1.6;
+    color: #111111;
+}
+
+/* ------------------------------------------------
+   LINKS
+   ------------------------------------------------ */
+a {
+    color: #111111;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ------------------------------------------------
+   FOOTER
+   ------------------------------------------------ */
+footer {
+    border-top: 2px solid #111111;
+    padding: 20px 0;
+}
+
+.footer-inner {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.footer-inner p {
+    font-size: 0.78rem;
+    color: #888888;
+    margin: 0;
+}
+
+/* ------------------------------------------------
+   RESPONSIVE
+   ------------------------------------------------ */
+/* ------------------------------------------------
+   Q&A ANSWER PAGES
+   ------------------------------------------------ */
+
+.qa-list {
+    margin-top: 28px;
+}
+
+.qa-item {
+    padding: 22px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.qa-item:last-child {
+    border-bottom: none;
+}
+
+.question-text {
+    font-weight: 600;
+    color: #111111;
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.q-num {
+    font-weight: 700;
+    margin-right: 6px;
+    color: #666666;
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+}
+
+.answer-block {
+    padding: 16px 20px;
+    background-color: #fafafa;
+    border-left: 3px solid #888888;
+}
+
+.answer-block p {
+    font-size: 0.93rem;
+    margin-bottom: 8px;
+    color: #111111;
+}
+
+.answer-block p:last-child {
+    margin-bottom: 0;
+}
+
+.answer-block ul,
+.answer-block ol {
+    padding-left: 20px;
+    margin-bottom: 8px;
+}
+
+.answer-block li {
+    font-size: 0.93rem;
+    margin-bottom: 5px;
+    line-height: 1.6;
+    color: #111111;
+}
+
+.answer-block strong {
+    font-weight: 700;
+}
+
+.answer-block pre {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: 0.82rem;
+    color: #444444;
+    white-space: pre-wrap;
+    margin: 10px 0;
+    line-height: 1.6;
+    padding: 10px 14px;
+    background-color: #f0f0f0;
+    border-left: 2px solid #cccccc;
+}
+
+.back-link {
+    margin-bottom: 36px;
+    font-size: 0.88rem;
+}
+
+.back-link a {
+    color: #555555;
+    text-decoration: none;
+    border-bottom: 1px solid #cccccc;
+}
+
+.back-link a:hover {
+    color: #111111;
+    border-bottom-color: #111111;
+}
+
+/* Answer index cards on pyq.html */
+.answer-index {
+    margin-top: 0;
+    margin-bottom: 52px;
+    border-top: 1px solid #dddddd;
+}
+
+.answer-index li {
+    display: flex;
+    gap: 20px;
+    align-items: baseline;
+    padding: 14px 0;
+    border-bottom: 1px solid #eeeeee;
+    list-style: none;
+    font-size: 0.93rem;
+}
+
+.answer-index li a {
+    font-weight: 600;
+    color: #111111;
+    text-decoration: none;
+    min-width: 220px;
+    flex-shrink: 0;
+}
+
+.answer-index li a:hover {
+    text-decoration: underline;
+}
+
+.answer-index li span {
+    color: #888888;
+    font-size: 0.85rem;
+}
+
+/* ------------------------------------------------
+   RESPONSIVE
+   ------------------------------------------------ */
+
+@media (max-width: 640px) {
+    .wrapper {
+        padding: 0 16px;
+    }
+
+    .nav-inner {
+        padding: 0 16px;
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    nav ul li a {
+        padding: 10px 10px;
+        font-size: 11px;
+    }
+
+    .page-header h1 {
+        font-size: 1.45rem;
+    }
+
+    h2 {
+        font-size: 1.1rem;
+    }
+
+    .unit-list li {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    section {
+        padding: 14px 16px;
+    }
+
+    .takeaways,
+    .imp-questions {
+        padding: 18px 20px;
+    }
+
+    .footer-inner {
+        padding: 0 16px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
